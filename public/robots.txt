@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://training-fandom.vercel.app/sitemap.xml
